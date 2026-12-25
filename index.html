@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>涩谷站前路口</title>
+  <meta name="description" content="雨刚停的傍晚，在涩谷站前走一走、开开车。请用电脑上的 Chrome 或 Edge 打开。">
+  <meta name="robots" content="noindex"><!-- 只给拿到网址的人看，不进搜索结果 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23565b69'/><g fill='%23f4f1ea'><path d='M5 24l4-16h3L8 24zM12 24l4-16h3l-4 16zM19 24l4-16h3l-4 16z'/></g></svg>">
+  <script type="module" crossorigin src="./assets/index-BsUpdVMY.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/shared-C8_RSo2d.js">
+  <link rel="modulepreload" crossorigin href="./assets/traffic-Cho4cfqO.js">
+  <link rel="modulepreload" crossorigin href="./assets/path-DD60seio.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CVMb0Y-N.css">
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="labels"></div>
+  <main id="start" class="loading">
+    <div class="bars" aria-hidden="true"><i id="unpainted"></i></div>
+    <h1>涩谷站前路口</h1>
+    <p id="status">正在读取程序……</p>
+    <div id="load">
+      <p class="total" role="status" aria-label="加载进度"><b id="percent">0</b><span>%</span></p>
+      <ol>
+        <li data-step="net"><span>下载街区、材质和字体</span><em></em></li>
+        <li data-step="signs"><span>画招牌和橱窗里的货品</span><em></em></li>
+        <li data-step="city"><span>搭楼和店铺</span><em></em></li>
+        <li data-step="street"><span>铺街道，种花木，架铁路和高架</span><em></em></li>
+        <li data-step="station"><span>建地下的车站</span><em></em></li>
+        <li data-step="shader"><span>准备显卡材质</span><em></em></li>
+        <li data-step="first"><span>打灯，画第一帧</span><em></em></li>
+        <li data-step="tune"><span>按这台电脑调清晰度和帧率</span><em></em></li>
+      </ol>
+    </div>
+    <button id="enter" disabled>开始步行</button>
+    <button id="lesson" disabled>第一次坐地铁？带你走一遍</button>
+    <fieldset id="quality"><legend>画质</legend>
+      <label><input type="radio" name="q" value="auto"><span>自动</span></label>
+      <label><input type="radio" name="q" value="low"><span>低</span></label>
+      <label><input type="radio" name="q" value="mid"><span>中</span></label>
+      <label><input type="radio" name="q" value="high"><span>高</span></label>
+    </fieldset>
+    <fieldset id="fps"><legend>帧率</legend>
+      <label><input type="radio" name="fps" value="0"><span>自动</span></label>
+      <label><input type="radio" name="fps" value="30"><span>30</span></label>
+      <label><input type="radio" name="fps" value="60"><span>60</span></label>
+      <label><input type="radio" name="fps" value="120"><span>120</span></label>
+    </fieldset>
+    <label id="wide"><span>全屏</span><kbd>P</kbd><input type="checkbox" id="full"><i></i></label>
+    <p id="tuned"></p>
+    <dl>
+      <div><dt>W A S D</dt><dd>行走</dd></div>
+      <div><dt>鼠标</dt><dd>转视角</dd></div>
+      <div><dt>Shift</dt><dd>走 / 跑</dd></div>
+      <div><dt>空格</dt><dd>跳 / 二段跳</dd></div>
+      <div><dt>G</dt><dd>去哪里（导航）</dd></div>
+      <div><dt>E</dt><dd>买票等操作</dd></div>
+      <div><dt>F</dt><dd>开车 / 桥上召唤</dd></div>
+      <div><dt>M</dt><dd>俯视地图 / 传送</dd></div>
+      <div><dt>V</dt><dd>声音开 / 关</dd></div>
+      <div><dt>C</dt><dd>车辆开 / 关</dd></div>
+      <div><dt>N</dt><dd>傍晚 / 夜景</dd></div>
+      <div><dt>B</dt><dd>灯光秀下一幕</dd></div>
+      <div><dt>1 ~ 9</dt><dd>视角（7~9 宵ノ環）</dd></div>
+      <div><dt>L</dt><dd>名称和数据</dd></div>
+      <div><dt>P</dt><dd>全屏</dd></div>
+      <div><dt>Esc</dt><dd>退出全屏并暂停</dd></div>
+    </dl>
+  </main>
+  <p id="toast" role="status"></p>
+  <pre id="stats" hidden></pre>
+  <footer>
+    出典：<a href="https://www.geospatial.jp/ckan/dataset/plateau-13113-shibuya-ku-2023" target="_blank" rel="noopener">国土交通省 PLATEAU</a> を加工して作成　·　道路和铁路位置参考 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+  </footer>
+</body>
+</html>
